@@ -1,0 +1,2 @@
+# shop_easy
+IT IS AN ECOMMERCE GROUP PROJECT
